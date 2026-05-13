@@ -1,0 +1,12 @@
+2026-05-12 19:05:24,429 - INFO - Reserva creada: Ana - Reserva de sala
+2026-05-12 19:05:24,430 - INFO - Reserva confirmada para Ana
+2026-05-12 19:05:24,430 - ERROR - Error creando reserva: Duración inválida
+2026-05-12 19:05:24,430 - INFO - Reserva cancelada para Ana
+2026-05-12 19:55:26,708 - INFO - Reserva creada: Ana - Reserva de sala
+2026-05-12 19:55:26,708 - INFO - Reserva confirmada para Ana
+2026-05-12 19:55:26,708 - ERROR - Error creando reserva: Duración inválida
+2026-05-12 19:55:26,709 - INFO - Reserva cancelada para Ana
+2026-05-12 19:56:05,050 - INFO - Reserva creada: Ana - Reserva de sala
+2026-05-12 19:56:05,050 - INFO - Reserva confirmada para Ana
+2026-05-12 19:56:05,050 - ERROR - Error creando reserva: Duración inválida
+2026-05-12 19:56:05,051 - INFO - Reserva cancelada para Ana
